@@ -1,3 +1,6 @@
+#ifndef FACTORIAL_H
+#define FACTORIAL_H
+
 #include <vector>
 #include <cstdint>
 #include "exception.h"
@@ -10,3 +13,5 @@ namespace algorithms {
     };
 
 } // namespace algorithms
+
+#endif // FACTORIAL_H
