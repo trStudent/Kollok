@@ -3,7 +3,7 @@
 #include <string>
 
 namespace algorithms {
-    std::vector<uint64_t> FactorialGenerator::generate(unsigned n) {
+    std::vector<uint64_t> FactorialGenerator::generate(unsigned int n) {
         if (n == 0) {
             throw BadRequest("n must be >= 1");
         }

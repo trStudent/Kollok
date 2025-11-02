@@ -6,7 +6,7 @@ namespace algorithms {
 
     class FactorialGenerator {
     public:
-        static std::vector<uint64_t> generate(unsigned n);
+        static std::vector<uint64_t> generate(unsigned int n);
     };
 
 } // namespace algorithms
